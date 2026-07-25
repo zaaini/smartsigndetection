@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Hand / Gesture shape -->
+    <path
+        android:fillColor="#00FFCC"
+        android:pathData="M7,11V5a1,1 0 0,1 2,0v5h1V4a1,1 0 0,1 2,0v6h1V5a1,1 0 0,1 2,0v7c0,2.21 -1.79,4 -4,4s-4,-1.79 -4,-4z"/>
+
+    <!-- AI detection circle -->
+    <path
+        android:fillColor="#00FFCC"
+        android:fillAlpha="0.4"
+        android:pathData="M12,2a10,10 0 1,0 10,10A10,10 0 0,0 12,2z"/>
+
+</vector>

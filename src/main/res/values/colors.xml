@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#2F80ED</color>
+    <color name="secondary">#56CCF2</color>
+    <color name="text_heading">#FFFFFF</color>
+    <color name="text_primary">#E0E0E0</color>
+    <color name="text_secondary">#B0BEC5</color>
+    <color name="text_disabled">#80FFFFFF</color>
+    <color name="button_primary">#2F80ED</color>
+    <color name="button_pressed">#1C5DC9</color>
+    <color name="bg_primary">#1B3C5A</color>
+    <color name="_7a8fa6">#7A8FA6</color>
+    <color name="eef5ff">#EEF5FF</color>
+    <color name="f5f7fa">#F5F7FA</color>
+    <color name="_1a1a3a">#1A1A3A</color>
+</resources>
