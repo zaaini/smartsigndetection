@@ -1,9 +1,3 @@
-<<<<<<< HEAD
-// Top-level build file where you can add configuration options common to all sub-projects/modules.
-plugins {
-    alias(libs.plugins.android.application) apply false
-    alias(libs.plugins.kotlin.android) apply false
-=======
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
@@ -66,5 +60,4 @@ dependencies {
     implementation("androidx.camera:camera-view:1.3.1")
     implementation("com.google.mediapipe:tasks-vision:latest.release")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.7.0")
->>>>>>> 704520245fa291614ba10f35d8293f5298169204
 }
