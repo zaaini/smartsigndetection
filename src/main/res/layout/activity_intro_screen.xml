@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/logo_background"
+    android:padding="24dp">
+
+    <!-- Small Badge -->
+
+    <LinearLayout
+        android:id="@+id/badgeLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="30dp">
+
+        <ImageView
+
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            app:tint="@android:color/white"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=" Smart Sign Language"
+            android:textColor="@android:color/white"
+            android:textSize="13sp"
+            android:fontFamily="@font/popinmedium"/>
+    </LinearLayout>
+
+
+    <!-- Logo -->
+
+    <ImageView
+        android:id="@+id/ivintro"
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:layout_marginTop="36dp"
+        android:src="@drawable/logo"
+        app:layout_constraintTop_toBottomOf="@id/badgeLayout"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+
+    <!-- Main Heading -->
+
+    <TextView
+        android:id="@+id/tvWelcome"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Break Communication\nBarriers"
+        android:textAlignment="center"
+        android:textColor="@android:color/white"
+        android:textStyle="bold"
+        android:textSize="30sp"
+        android:fontFamily="@font/calistoga"
+        android:layout_marginTop="30dp"
+        app:layout_constraintTop_toBottomOf="@id/ivintro"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+
+    <!-- Description -->
+
+    <TextView
+        android:id="@+id/tvDesc"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="18dp"
+        android:layout_marginEnd="18dp"
+        android:text="Translate hand gestures into text instantly using AI-powered sign language recognition. Fast, accurate and works completely offline."
+        android:textAlignment="center"
+        android:textColor="#E8EAF6"
+        android:textSize="15sp"
+        android:fontFamily="@font/robotoregulare"
+        android:lineSpacingExtra="5dp"
+        app:layout_constraintTop_toBottomOf="@id/tvWelcome"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+
+    <!-- Start Button -->
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/bnStart"
+        android:layout_width="0dp"
+        android:layout_height="58dp"
+        android:layout_marginBottom="35dp"
+        android:text="Get Started"
+        android:textAllCaps="false"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        android:fontFamily="@font/popinmedium"
+        android:textColor="@color/text_primary"
+        app:backgroundTint="@color/bg_primary"
+        app:cornerRadius="30dp"
+        app:icon="@drawable/baseline_arrow_forward_24"
+        app:iconGravity="textEnd"
+        app:iconPadding="10dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

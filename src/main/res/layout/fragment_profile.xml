@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_glow_circle"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Title -->
+
+        <TextView
+            android:layout_marginTop="20dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="About Smart Sign Detector"
+            android:textColor="@color/_1a1a3a"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:fontFamily="@font/calistoga"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Version 1.0"
+            android:textColor="#000000"
+            android:textSize="14sp"
+            android:fontFamily="@font/popinmedium"/>
+
+
+        <!-- About Card -->
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="18dp"
+            app:cardElevation="5dp"
+            app:strokeColor="#E0E7FF"
+            app:cardUseCompatPadding="true"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="352dp"
+                android:layout_height="341dp"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/calistoga"
+                    android:text="🤟 About the App"
+                    android:textColor="@color/_1a1a3a"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:fontFamily="@font/robotoregulare"
+                    android:lineSpacingExtra="6dp"
+                    android:paddingHorizontal="5dp"
+                    android:text="Smart Sign Language Detector is an AI-powered Android application that recognizes hand gestures in real time using Google MediaPipe Hand Landmarker and Gesture Recognizer. The system detects 21 hand landmarks from the camera feed and classifies them into sign language gestures, converting them instantly into readable text. The application is optimized for fast, accurate, and offline gesture recognition, making communication easier for users."
+                    android:textColor="#4B5563"
+                    android:textSize="15sp" />
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+
+        <!-- Technologies -->
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="18dp"
+            app:cardElevation="4dp"
+            app:cardUseCompatPadding="true"
+
+            app:strokeColor="#E5E7EB"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:cardUseCompatPadding="true"
+
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🛠 Technologies Used"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/_1a1a3a"
+                    android:fontFamily="@font/calistoga"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:textColor="#4B5563"
+                    android:fontFamily="@font/robotoregulare"
+                    android:textSize="15sp"
+                    android:lineSpacingExtra="5dp"
+                    android:text="• Google MediaPipe&#10;• Hand Landmarker&#10;• Gesture Recognizer&#10;• TensorFlow Lite&#10;• CameraX&#10;• Kotlin"/>
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+
+        <!-- Features -->
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="18dp"
+            app:cardUseCompatPadding="true"
+
+            app:cardElevation="4dp"
+            app:strokeColor="#DCFCE7"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="✨ Features"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/_1a1a3a"
+                    android:fontFamily="@font/calistoga"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:fontFamily="@font/robotoregulare"
+                    android:textColor="#4B5563"
+                    android:textSize="15sp"
+                    android:lineSpacingExtra="5dp"
+                    android:text="✓ Real-time hand detection&#10;✓ 21 Hand Landmarks&#10;✓ AI Gesture Recognition&#10;✓ Offline Processing&#10;✓ Fast Inference&#10;✓ User-Friendly Interface"/>
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+
+        <!-- Developers -->
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="20dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="18dp"
+            app:cardUseCompatPadding="true"
+
+            app:cardElevation="4dp"
+            app:strokeColor="#FFE4B5"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="👨‍💻 Developed By"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/_1a1a3a"
+                    android:fontFamily="@font/calistoga"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="• Hassan Nadeem"
+                    android:textSize="15sp"
+                    android:textColor="#4B5563"
+                    android:fontFamily="@font/popinregular"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Faris Shabbir"
+                    android:textSize="15sp"
+                    android:textColor="#4B5563"
+                    android:fontFamily="@font/popinregular"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Noman Bin Rauf"
+                    android:textSize="15sp"
+                    android:textColor="#4B5563"
+                    android:fontFamily="@font/popinregular"/>
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+
+</ScrollView>

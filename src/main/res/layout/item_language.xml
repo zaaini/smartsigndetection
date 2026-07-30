@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="7dp"
+    android:layout_marginVertical="6dp"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="10dp"
+    app:cardElevation="0dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="10dp">
+
+        <!-- 🌍 Flag / Icon -->
+        <ImageView
+            android:id="@+id/imgFlag"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/bg_circle_soft"
+            android:padding="8dp"
+            android:scaleType="centerInside" />
+
+        <!-- 📝 Text Section -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <!-- Language Name -->
+            <TextView
+                android:id="@+id/txtLanguage"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/calistoga"
+                android:text="English"
+                android:textColor="@color/black"
+                android:textSize="12sp" />
+
+            <!-- Native Name -->
+            <TextView
+                android:id="@+id/txtNative"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:fontFamily="@font/popinmedium"
+                android:text="English"
+                android:textColor="@color/_7a8fa6"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- ✔ Selected Indicator -->
+        <ImageView
+            android:id="@+id/imgCheck"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/tick_svgrepo_com"
+            android:visibility="gone"
+            app:tint="#2F80ED" />
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
