@@ -48,7 +48,7 @@
             app:strokeWidth="1dp">
 
             <LinearLayout
-                android:layout_width="352dp"
+                android:layout_width="wrap_content"
                 android:layout_height="341dp"
                 android:orientation="vertical"
                 android:padding="20dp">
@@ -63,16 +63,17 @@
                     android:textStyle="bold" />
 
                 <TextView
-                    android:layout_width="match_parent"
+                    android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="12dp"
                     android:fontFamily="@font/robotoregulare"
-                    android:lineSpacingExtra="6dp"
                     android:paddingHorizontal="5dp"
                     android:text="Smart Sign Language Detector is an AI-powered Android application that recognizes hand gestures in real time using Google MediaPipe Hand Landmarker and Gesture Recognizer. The system detects 21 hand landmarks from the camera feed and classifies them into sign language gestures, converting them instantly into readable text. The application is optimized for fast, accurate, and offline gesture recognition, making communication easier for users."
                     android:textColor="#4B5563"
-                    android:textSize="15sp" />
-
+                    android:textSize="15sp"
+                    android:lineSpacingExtra="2dp"
+                    android:breakStrategy="high_quality"
+                    android:hyphenationFrequency="normal" />
             </LinearLayout>
 
         </com.google.android.material.card.MaterialCardView>
