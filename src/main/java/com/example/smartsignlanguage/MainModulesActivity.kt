@@ -1,38 +1,37 @@
-package com.example.smartsignlanguage
+    package com.example.smartsignlanguage
 
-import android.os.Bundle
-import androidx.activity.enableEdgeToEdge
-import androidx.appcompat.app.AppCompatActivity
-import androidx.navigation.NavController
-import androidx.navigation.findNavController
-import androidx.navigation.ui.setupWithNavController
-import com.example.smartsignlanguage.databinding.ActivityMainModulesBinding
+    import android.os.Bundle
+    import androidx.activity.enableEdgeToEdge
+    import androidx.appcompat.app.AppCompatActivity
+    import androidx.navigation.NavController
+    import androidx.navigation.findNavController
+    import androidx.navigation.ui.setupWithNavController
+    import com.example.smartsignlanguage.databinding.ActivityMainModulesBinding
 
-class MainModulesActivity : AppCompatActivity() {
+    class MainModulesActivity : AppCompatActivity() {
 
-    private lateinit var binding: ActivityMainModulesBinding
+        private lateinit var binding: ActivityMainModulesBinding
 
-    override fun onCreate(savedInstanceState: Bundle?) {
-        super.onCreate(savedInstanceState)
+        override fun onCreate(savedInstanceState: Bundle?) {
+            super.onCreate(savedInstanceState)
 
-        enableEdgeToEdge()
 
-        // Initialize Binding
-        binding = ActivityMainModulesBinding.inflate(layoutInflater)
+            // Initialize Binding
+            binding = ActivityMainModulesBinding.inflate(layoutInflater)
 
-        // Set Layout
-        setContentView(binding.root)
+            // Set Layout
+            setContentView(binding.root)
 
-        // Insets
+            // Insets
 
-        // Nav Controller
-        val navHostFragment  =
-            supportFragmentManager.findFragmentById(R.id.nav_host_fragment_main)
-                    as androidx.navigation.fragment.NavHostFragment
+            // Nav Controller
+            val navHostFragment  =
+                supportFragmentManager.findFragmentById(R.id.nav_host_fragment_main)
+                        as androidx.navigation.fragment.NavHostFragment
 
-        // Connect Bottom Nav with Navigation Graph
-        val navController = navHostFragment.navController
-        binding.bottomNav.setupWithNavController(navController)
+            // Connect Bottom Nav with Navigation Graph
+            val navController = navHostFragment.navController
+            binding.bottomNav.setupWithNavController(navController)
 
+        }
     }
-}

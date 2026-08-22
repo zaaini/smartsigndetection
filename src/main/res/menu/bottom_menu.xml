@@ -1,19 +1,18 @@
-<?xml version="1.0" encoding="utf-8"?>
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
 
     <item
         android:id="@+id/homeFragment"
-        android:icon="@drawable/home_4_svgrepo_com"
-        android:title="Home" />
+        android:icon="@android:drawable/ic_menu_camera"
+        android:title="Home"/>
 
     <item
         android:id="@+id/signDectectFragment"
-        android:icon="@drawable/video_svgrepo_com"
-        android:title="Camera" />
+        android:icon="@android:drawable/ic_menu_call"
+        android:title="Camera"/>
 
     <item
         android:id="@+id/profileFragment2"
-        android:icon="@drawable/outline_add_task_24"
-        android:title="Overview" />
+        android:icon="@android:drawable/ic_menu_info_details"
+        android:title="Overview"/>
 
 </menu>
